@@ -35,8 +35,8 @@
 <h2 align="center"><img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY255NXg5YjhjNXR1YXFwZ2Z2d3dlMTJzcXhvbGxlaG42ZzczenoydiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YUUFqPfYVUrvIFzEUJ/giphy.gif" alt="Chart" width="35" /> GitHub Analytics</h2>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kisuhaile&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kisuhaile&layout=compact&langs_count=7&theme=dracula" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=KisuHaile&show_icons=true&theme=dracula&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KisuHaile&layout=compact&langs_count=7&theme=dracula" />
 </div>
 
 <br/>
