@@ -25,8 +25,10 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,py,java,cpp" />
   <br>
-  <img src="https://skillicons.dev/icons?i=react,vite,nodejs,figma" />
+  <img src="https://skillicons.dev/icons?i=react,vite,nodejs,angular,dotnet,figma" />
+  <br>
   <img src="https://static.vecteezy.com/system/resources/thumbnails/073/494/184/small/canva-circular-logo-glossy-modern-finish-free-png.png" alt="Canva" height="50" />
+  
   
 </div>
 
